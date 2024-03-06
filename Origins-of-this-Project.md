@@ -2,4 +2,4 @@ The Structural Genomics Consortium (SGC) is collaborating with the Rapidly Emerg
 
 The collaboration is driven by identification and isolation of viral target proteins, and establishing assays to conduct high-throughput screening of various commercial and non-commercial libraries. The aim is to identify hits that can act as starting points for further medicinal chemistry development, that can eventually lead to new drugs we can use to combat viral infections that have potential to spread widely globally. All generated data is available online and updated regularly. Check out the [SGC repositories](https://github.com/orgs/StructuralGenomicsConsortium/repositories?type=all) to see all our ongoing and archived projects. 
 
-One promising protein target is the Chikungunya virus nsp2 helicase, and this repository outlines our DEL-ML efforts to identify a chemical probe for this protein. 
+One promising protein target is the Chikungunya virus nsp2 protease, and this repository outlines our DEL-ML efforts to identify a chemical probe for this protein. 
