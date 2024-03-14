@@ -2,7 +2,7 @@ The company X-Chem has designed and synthesized DNA-encoded libraries (DEL) of 1
 
 To identify hits from the screen, X-Chem used a machine learning (ML) model they developed, giving 30,000 compounds has revealed positive training from the 12 billion compounds. 
 
-X-Chen has used the ML model to predict the binding affinity of commercially-available compounds (Enamine and MCULE) on CHIKV nsP2 protease. 
+X-Chem has used the ML model to predict the binding affinity of commercially-available compounds (Enamine and MCULE) on CHIKV nsP2 protease. 
 
 The MCULE compounds were expensive ($500 each), so only 134 Enamine compounds were ordered of which 127 compounds were delivered and tested.
 
