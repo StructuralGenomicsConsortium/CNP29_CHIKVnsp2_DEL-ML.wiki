@@ -4,8 +4,5 @@ To identify hits from the screen, X-Chem used a machine learning (ML) model they
 
 X-Chem has used the ML model to predict the binding affinity of commercially-available compounds (Enamine and MCULE) on CHIKV nsP2 protease. 
 
-The MCULE compounds were expensive ($500 each), so only 134 Enamine compounds were ordered of which 127 compounds were delivered and tested.
 
-This produced 4 compounds with IC50 < 15 µM, 3 compounds with IC50 between 80 and 100 µM and 120 compounds IC50 > 120 µM activity using a biochemical assay.
-
-[Background:story nsP2 protease DEL-ML.pptx](https://github.com/StructuralGenomicsConsortium/CNP29_CHIKVnsp2_DEL-ML/files/14490474/Background.story.nsP2.protease.DEL-ML.pptx)
+![image](https://github.com/StructuralGenomicsConsortium/CNP29_CHIKVnsp2_DEL-ML/assets/135242493/fe5ed00d-bdf2-417a-afea-65a33d902d29)
