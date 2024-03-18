@@ -1,3 +1,7 @@
+
+[[The Story So Far]]
+
+
 ### Background
 
 [[Rules of Participation]]
@@ -8,7 +12,6 @@
 
 [[Hit Triage]]
 
-[[The Story So Far]]
 
 
 
